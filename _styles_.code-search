@@ -1,0 +1,117 @@
+# Query: ../styles/
+# Flags: WordMatch
+# ContextLines: 1
+
+28 results - 21 files
+
+Agri-Tourism--main\BookingModal.jsx:
+  4  import { calculateNights, formatPrice } from '../utils/booking';
+  5: import './modal.css';
+  6: import './booking-modal.css';
+  7  
+
+Agri-Tourism--main\BookingPanel.jsx:
+  6  import BookingModal from './BookingModal';
+  7: import './booking-panel.css';
+  8  
+
+Agri-Tourism--main\Dining.jsx:
+  3  import SectionReveal from './SectionReveal';
+  4: import './dining.css';
+  5  
+
+Agri-Tourism--main\Experiences.jsx:
+  3  import SectionReveal from './SectionReveal';
+  4: import './experiences.css';
+  5  
+
+Agri-Tourism--main\Explore.jsx:
+  6  import { farmTypes, budgetOptions, filterProperties } from './data';
+  7: import './explore.css';
+  8  
+
+Agri-Tourism--main\FarmerDashboard.jsx:
+  2  import { FiEdit2, FiPlus } from 'react-icons/fi';
+  3: import './farmers.cs
+
+Agri-Tourism--main\FarmerRegistration.jsx:
+  4  import { farmTypes } from './data';
+  5: import './farmers.css';
+  6  
+
+Agri-Tourism--main\Farmers.jsx:
+  5  import FarmerDashboard from './FarmerDashboard';
+  6: import './farmers.css';
+  7  
+
+Agri-Tourism--main\Footer.jsx:
+  4  import { navLinks } from './data';
+  5: import './footer.css';
+  6  
+
+Agri-Tourism--main\Gallery.jsx:
+  3  import SectionReveal from './SectionReveal';
+  4: import './gallery.css';
+  5  
+
+Agri-Tourism--main\Hero.jsx:
+  3  import SearchBar from './SearchBar';
+  4: import './hero.css';
+  5  
+
+Agri-Tourism--main\LoadingScreen.jsx:
+  1  import { motion } from 'framer-motion';
+  2: import './loading.css';
+  3  
+
+Agri-Tourism--main\NashikPlaces.jsx:
+  3  import SectionReveal from './SectionReveal';
+  4: import './experiences.css';
+  5: import './card-actions.css';
+  6: import './nashik-places.css';
+  7  
+
+Agri-Tourism--main\Navbar.jsx:
+  5  import { navLinks } from './data';
+  6: import './navbar.css';
+  7  
+
+Agri-Tourism--main\NearbyHotels.jsx:
+  4  import SectionReveal from './SectionReveal';
+  5: import './experiences.css';
+  6: import './card-actions.css';
+  7: import './nearby-hotels.css';
+  8  
+
+Agri-Tourism--main\PopularDestinations.jsx:
+  4  import SectionReveal from './SectionReveal';
+  5: import './destinations.css';
+  6  
+
+Agri-Tourism--main\PropertyCard.jsx:
+  3  import { FaStar } from 'react-icons/fa';
+  4: import './property-card.css';
+  5  
+  
+
+Agri-Tourism--main\PropertyDetails.jsx:
+   9  import SectionReveal from './SectionReveal';
+  10: import './property-details.css';
+  11: import './experiences.css';
+  12: import './card-actions.css';
+  13  
+
+Agri-Tourism--main\SearchBar.jsx:
+  5  import { searchSuggestions } from './data';
+  6: import './search-bar.css';
+  7  
+
+Agri-Tourism--main\Testimonials.jsx:
+  4  import SectionReveal from './SectionReveal';
+  5: import './testimonials.css';
+  6  
+
+Agri-Tourism--main\VillageStay.jsx:
+  6  import AvailabilityModal from './AvailabilityModal';
+  7: import './village-stay.css';
+  8  
